@@ -55,6 +55,32 @@
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
-// djaiodjwa
+// Console.WriteLine("Skriv ett tal:");
+// string text = Console.ReadLine();
+
+// int tal = int.Parse(text);
+
+// Console.WriteLine(tal * 2);
+
+// Console.ReadLine();
+
+/////////////////////////////////////////////////////////////////////////////////////////Console.WriteLine("Skriv ett tal:");
+// string text = Console.ReadLine();
+
+// bool lyckades = int.TryParse(text, out int tal);
+
+// if (lyckades)
+// {
+//     Console.WriteLine(tal * 2);
+// }
+// else
+// {
+//     Console.WriteLine("Det där är inte en siffra!");
+// }
+/////////////////////////////////////////////////////////////////////
+
+
+
+
 
 
