@@ -101,10 +101,27 @@
 // }
 // Console.ReadLine();
 
-//////////////////////////////////////////////////////7
+//////////////////////////////////////////////////////
 
 
+// Console.WriteLine("Skriv ett tal:");
+// string text = Console.ReadLine();
 
+// bool lyckades = int.TryParse(text, out int tal);
+
+// while (!lyckades)
+// {
+//     Console.WriteLine("Det där är inte en siffra! Försök igen:");
+//     text = Console.ReadLine();
+
+//     lyckades = int.TryParse(text, out tal);
+// }
+
+// Console.WriteLine("Du skrev ett giltigt tal: " + tal);
+
+// Console.ReadLine();
+
+/////////////////////////////////////////////////////////////////
 
 
 
