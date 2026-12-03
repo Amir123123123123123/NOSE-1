@@ -1,83 +1,110 @@
-﻿// if (6 >= 3)
-// {
-//     Console.WriteLine("Hello, World!");
-// }
+﻿// // if (6 >= 3)
+// // {
+// //     Console.WriteLine("Hello, World!");
+// // }
 
-///////////////////////////////////////////////////////////////////////////////////
+// ///////////////////////////////////////////////////////////////////////////////////
 
-// Console.WriteLine("Enter username:");
-// string username = Console.ReadLine();
+// // Console.WriteLine("Enter username:");
+// // string username = Console.ReadLine();
 
-// Console.WriteLine("Enter password:");
-// string password = Console.ReadLine();
+// // Console.WriteLine("Enter password:");
+// // string password = Console.ReadLine();
 
-// if (username == "kalleanka" && password == "6767")
-// {
-//     Console.WriteLine("Welcome!");
-// }
-// else
-// {
-//     Console.WriteLine("Wrong password or username");
-// }
+// // if (username == "kalleanka" && password == "6767")
+// // {
+// //     Console.WriteLine("Welcome!");
+// // }
+// // else
+// // {
+// //     Console.WriteLine("Wrong password or username");
+// // }
 
-/////////////////////////////////////////////////////////////////////////////////
-// for (int i = 0; i < 32; i++)
-// {
-//     Console.WriteLine("Hello, World");
-// }
+// /////////////////////////////////////////////////////////////////////////////////
+// // for (int i = 0; i < 32; i++)
+// // {
+// //     Console.WriteLine("Hello, World");
+// // }
 
-//////////////////////////////////////////////////////////////////////////////////
+// //////////////////////////////////////////////////////////////////////////////////
 
-// string password = "";
+// // string password = "";
 
-// while (password != "6767")
-// {
-//     Console.WriteLine("Enter password:");
-//     password = Console.ReadLine();
-// }
+// // while (password != "6767")
+// // {
+// //     Console.WriteLine("Enter password:");
+// //     password = Console.ReadLine();
+// // }
 
-// Console.WriteLine("Welcome!");
+// // Console.WriteLine("Welcome!");
 
 
-/////////////////////////////////////////////////////////////////////////////////////
+// /////////////////////////////////////////////////////////////////////////////////////
+
+// // for (int i = 0; i < 5; i++)
+// // {
+// //     Console.WriteLine("Enter a number:");
+// //     int number = int.Parse(Console.ReadLine());
+
+// //     if (number > 5)
+// //     {
+// //         Console.WriteLine("högre än 5!");
+// //     }   
+// // }
+// // Console.ReadLine();
+
+// /////////////////////////////////////////////////////////////////////////////////////////
+
+// // Console.WriteLine("Skriv ett tal:");
+// // string text = Console.ReadLine();
+
+// // int tal = int.Parse(text);
+
+// // Console.WriteLine(tal * 2);
+
+// // Console.ReadLine();
+
+// /////////////////////////////////////////////////////////////////////////////////////////Console.WriteLine("Skriv ett tal:");
+// // string text = Console.ReadLine();
+
+// // bool lyckades = int.TryParse(text, out int tal);
+
+// // if (lyckades)
+// // {
+// //     Console.WriteLine(tal * 2);
+// // }
+// // else
+// // {
+// //     Console.WriteLine("Det där är inte en siffra!");
+// // }
+// Console.ReadLine();
+// /////////////////////////////////////////////////////////////////////
 
 // for (int i = 0; i < 5; i++)
 // {
-//     Console.WriteLine("Enter a number:");
-//     int number = int.Parse(Console.ReadLine());
+//     Console.WriteLine("Skriv ett tal:");
+//     string text = Console.ReadLine();
 
-//     if (number > 5)
+//     bool lyckades = int.TryParse(text, out int tal);
+
+//     if (lyckades)
 //     {
-//         Console.WriteLine("högre än 5!");
-//     }   
+//         if (tal > 5)
+//         {
+//             Console.WriteLine("Högre än 5!");
+//         }
+//     }
+//     else
+//     {
+//         Console.WriteLine("Det där är inte en siffra!");
+//     }
 // }
 // Console.ReadLine();
 
-/////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////7
 
-// Console.WriteLine("Skriv ett tal:");
-// string text = Console.ReadLine();
 
-// int tal = int.Parse(text);
 
-// Console.WriteLine(tal * 2);
-
-// Console.ReadLine();
-
-/////////////////////////////////////////////////////////////////////////////////////////Console.WriteLine("Skriv ett tal:");
-// string text = Console.ReadLine();
-
-// bool lyckades = int.TryParse(text, out int tal);
-
-// if (lyckades)
-// {
-//     Console.WriteLine(tal * 2);
-// }
-// else
-// {
-//     Console.WriteLine("Det där är inte en siffra!");
-// }
-/////////////////////////////////////////////////////////////////////
 
 
 
